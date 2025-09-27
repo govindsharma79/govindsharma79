@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Govind Sharma</h1>
-<h3 align="center">I currently learning cyber security & Ethical hacking</h3>
+<h3 align="center">I currently learning cyber security & web development</h3>
 
 <img align="right" alt="coding" width="400" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzJkM2ZrdGQyMW12eno3ZGdtOXRqcXVpZHVtNDFucHlzc3c5NXoxcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ML15sUZFNyMy0Yv55m/giphy.gif">
 
